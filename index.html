@@ -3,61 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Editor 3: Mã Nguồn Có Bình Luận Phân Khu</title>
+  <title>Editor 4: Cấu Trúc Div Và Thụt Dòng Chuẩn</title>
   
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
       margin: 0;
       padding: 0;
-      background-color: #fcfcfc;
-      color: #444;
+      background-color: #f8f9fa;
+      color: #333;
     }
-    header {
-      background-color: #007bff;
-      color: white;
-      padding: 20px 0;
-      text-align: center;
-    }
-    main {
-      max-width: 700px;
-      margin: 30px auto;
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
       padding: 20px;
-      background: white;
-      border: 1px solid #eee;
-      border-radius: 6px;
+    }
+    .card-parent {
+      background: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    }
+    .content-child {
+      background-color: #f1f3f5;
+      border-left: 5px solid #007bff;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 0 4px 4px 0;
+    }
+    h1 {
+      color: #1a1a1a;
+      margin-top: 0;
+    }
+    p {
+      color: #4a4a4a;
     }
     footer {
       text-align: center;
-      padding: 15px;
-      background-color: #f1f1f1;
+      margin-top: 40px;
+      color: #868e96;
       font-size: 0.9rem;
     }
   </style>
 </head>
 <body>
 
-  <header>
-    <h1>Dự Án Đánh Dấu Cấu Trúc</h1>
-    <p>Sử dụng bình luận để quản lý mã nguồn hiệu quả</p>
-  </header>
+  <div class="container">
+    
+    <div class="card-parent">
+      <h1>Học Cách Căn Lề Và Thụt Dòng</h1>
+      <p>Thẻ h1 và thẻ p này đang là con trực tiếp của khối <code>.card-parent</code>.</p>
 
-
-  <main>
-    <section>
-      <h2>Tại sao cần phân tách 3 khu vực này?</h2>
-      <p>
-        Hầu hết mọi website hiện đại đều được chia thành ba phần chính: Đầu trang (chứa logo/menu), 
-        Thân trang (chứa nội dung thay đổi tùy bài viết) và Chân trang (chứa bản quyền/liên hệ). 
-        Đặt bình luận ở đầu mỗi khu vực giúp bạn định vị nhanh đoạn code cần sửa mà không bị hoa mắt.
-      </p>
-    </section>
-  </main>
+      <div class="content-child">
+        <h2>Tiêu đề nằm trong div con</h2>
+        <p>Quan sát mã nguồn để thấy khối <code>.content-child</code> này đã được thụt lề lùi vào trong so với khối cha của nó.</p>
+      </div></div></div>
 
 
   <footer>
-    <p>&copy; 2026 Thực hành viết code sạch. Biên tập bởi Editor 3.</p>
+    <p>&copy; 2026 Thực hành cấu trúc lồng nhau. Biên tập bởi Editor 4.</p>
   </footer>
 
-  </body>
+
+  <script src="js/script.js"></script>
+
+</body>
 </html>
